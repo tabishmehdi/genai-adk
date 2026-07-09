@@ -1,0 +1,1 @@
+"""Production FastAPI application exposing the Google ADK code pipeline agent."""
